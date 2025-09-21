@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Valentina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="background-music" src="Good Kid - From The Start (Laufey Cover) - Good Kid.mp3" loop></audio>
+    <div id="hearts-container"></div>
+
+    <section class="scene active" id="scene1">
+        <h1 class="title">Valentina</h1>
+        <div class="music-controls">
+            <button class="btn music-btn" onclick="playAudio()">Play música</button>
+            <p class="music-text">Apriétalo antes de apretar "Para ti"</p>
+        </div>
+        <button class="btn" onclick="nextScene()">Para ti</button>
+    </section>
+
+    <section class="scene scene-pink" id="scene2">
+        <h2>💖 Para alguien muy especial 💖</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="image (52).png" alt="Flores para Valentina">
+            </div>
+            <div class="text-box">
+                <p>
+                    Valentina, quería hacer algo único para vos.
+                    <br>
+                    No importa la distancia, siempre quiero verte sonreír.
+                    <br>
+                    Sos alguien increíble y me alegra tenerte en mi vida 🌸.
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-cyan" id="scene3">
+        <h2>💙 Un cielo de corazones 💙</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="valentina.jpg" alt="Foto de Valentina">
+            </div>
+            <div class="text-box">
+                <p>
+                    Como el cielo azul, mi cariño por vos está lleno de luz y calma.
+                    <br>
+                    Vos sos mi lugar seguro y lleno de confianza
+                    <br>
+                    Yo a vos te soy leal, pq mi lealtad siempre estara contigo
+                    <br>
+                    Con vos puedo estar tranquilo 
+                    
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+    
+    <section class="scene scene-purple" id="scene4">
+        <h2>💜 Mi pensamiento 💜</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="image (46).png" alt="Amigos a la distancia">
+            </div>
+            <div class="text-box">
+                <p>
+                    Como el morado sos mi inspiracion cada dia
+                    <br>
+                    Aunque sea duro nuestra conexión siempre está a un mensaje de distancia.
+                    <br>
+                    Para mi sos parte de la realeza pq para mi sos una reina ^^
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-green" id="scene5">
+        <h2>💚 No vivo sin vos💚</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="image (47).png" alt="Riendo juntos">
+            </div>
+            <div class="text-box">
+                <p>
+                    Me das una seguridad increible, me encanta tu remera :C
+                    <br>
+                    Ya que cuando me siento mal, para curarme recuerdo cada vez que me hiciste reír
+                    <br>
+                    Gracias a vos vivo feliz y energetico
+                    <br>
+                    Porque vos sos un regalo de la naturaleza para mi
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-gold" id="scene6">
+        <h2>✨ Un alma radiante ✨</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="image (53).png" alt="Foto de una persona brillante">
+            </div>
+            <div class="text-box">
+                <p>
+                    Tu energía es contagiosa, y tu corazón es de oro.
+                    Es un privilegio ver el mundo a través de tus ojos.
+                    Porque si fuera un ladron robaria tus ojos de radiantes
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-lavender" id="scene7">
+        <h2>Mi lugar seguro</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="image (48).png" alt="Un abrazo o un lugar tranquilo">
+            </div>
+            <div class="text-box">
+                <p>
+                    Cuando hablo contigo, siento que puedo ser yo mismo.
+                    Gracias por se mi cuevita en los tiempos de guerra mas duros.
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-orange" id="scene8">
+        <h2>Un recuerdo inolvidable</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="1c07c7cc-1307-4b87-aca7-f2df7800c825.jpg" alt="Recuerdo de un viaje o un momento especial">
+            </div>
+            <div class="text-box">
+                <p>
+                    Cada aventura que compartimos, por pequeña que sea,
+                    se queda grabada en mi memoria como algo invaluable.
+                    Vos siempre estaras en mi corazon, siento q sos eterna para mi
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-navy" id="scene9">
+        <h2>Sueños y futuro</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="image (49).png" alt="Un cielo estrellado o un camino">
+            </div>
+            <div class="text-box">
+                <p>
+                    Quiero que sepas que estoy aquí para apoyarte en cada paso
+                    que des hacia tus sueños, por más grandes que sean. Y aunque 
+                    haya alguien q te los arruine siempre sere yo el q los reconstruya
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-coral" id="scene10">
+        <h2>Tu bondad, mi inspiración</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="image (50).png" alt="Un gesto amable">
+            </div>
+            <div class="text-box">
+                <p>
+                    Tu forma de cuidar a los demás me inspira a ser una mejor persona.
+                    El mundo es un lugar más bonito contigo. Somos 2 en un mundo donde
+                    <br>
+                    "Mira q lindo perro" en un mundo de "No lo toques"
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-skyblue" id="scene11">
+        <h2>Un hilo que nos une</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="image (51).png" alt="Dos manos unidas o un hilo">
+            </div>
+            <div class="text-box">
+                <p>
+                    No hay distancia que pueda romper el lazo que nos une.
+                    Estoy agradecido por cada momento que te tengo en mi vida.
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-chocolate" id="scene12">
+        <h2>Todo lo mejor para ti</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="ff58e28d-9e23-46ed-b780-d5e9d60fb8d4.jpg" alt="Un regalo o algo brillante">
+            </div>
+            <div class="text-box">
+                <p>
+                    Deseo que la vida te devuelva toda la alegría
+                    que le das a los que te rodean. Te mereces el mundo.
+                    Te amo como nunca ame a nadie.
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-rose" id="scene13">
+        <h2>¡Sorpresa!</h2>
+        <div class="card-container">
+            <div class="image-box">
+                <img src="cf2f653f-51b4-4b20-815a-4d1b12fca809.jpg" alt="Un regalo o algo festivo">
+            </div>
+            <div class="text-box">
+                <p>
+                    Espero que este pequeño detalle te haya sacado una sonrisa.
+                    Sabes que te quiero mucho, Valentina.
+                </p>
+            </div>
+        </div>
+        <button class="btn" onclick="nextScene()">➡️</button>
+    </section>
+
+    <section class="scene scene-end" id="scene14">
+        <h2>✨ Gracias por estar en mi vida ✨</h2>
+        <p>Este es un pequeño regalo desde la distancia 💕</p>
+        <button class="btn" onclick="showYellowFlowers()">Recibir mis flores amarillas para ti</button>
+    </section>
+
+    <section class="scene scene-yellow-flowers" id="scene15">
+        <h2 class="flower-title">Amarilo, el color q vos me das, felicidad.</h2>
+        <img src="7de67fa0-f102-46f9-917a-98b1c10b4c3e.png" alt="Flores amarillas" class="final-flower-image">
+        <p class="love-message">Te amo, Valentina 💛</p>
+        <button class="btn" onclick="goToStart()">Volver a empezar</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

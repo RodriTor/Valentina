@@ -1,0 +1,248 @@
+body {
+    margin: 0;
+    font-family: 'Comic Neue', cursive;
+    background: #ffc4d6;
+}
+
+.scene {
+    display: none;
+    text-align: center;
+    height: 100vh;
+    padding: 20px;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+.scene.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    font-size: 4.5em;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 1.2em;
+    background: #ff4d88;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background: #ff3385;
+}
+
+/* Contenedor principal de la imagen y el texto */
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 90%;
+    max-width: 800px;
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.image-box {
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.text-box {
+    text-align: left;
+    max-width: 400px;
+    color: #333;
+}
+
+.text-box p {
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+/* Escena cyan */
+.scene.cyan {
+    background: #00c8d6;
+    color: #003333;
+}
+
+/* Corazones animados */
+#hearts-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.heart {
+    position: absolute;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+    opacity: 0.6;
+}
+
+.heart.red {
+    color: #ff4d88;
+}
+
+.heart.blue {
+    color: #00c8d6;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(100vh) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-10vh) scale(0.5);
+        opacity: 0;
+    }
+}
+
+.music-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.music-btn {
+    padding: 8px 15px;
+    font-size: 1em;
+}
+
+.music-text {
+    font-size: 0.9em;
+    color: rgba(255, 255, 255, 0.8);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 200px;
+}
+
+/* Colores de las escenas */
+.scene-pink {
+    background: #ffc4d6;
+    color: #fff;
+}
+
+.scene-cyan {
+    background: #00c8d6;
+    color: #003333;
+}
+
+.scene-purple {
+    background: #8e44ad;
+    color: #fff;
+}
+
+.scene-green {
+    background: #27ae60;
+    color: #fff;
+}
+
+.scene-gold {
+    background: #f1c40f;
+    color: #333;
+}
+
+.scene-lavender {
+    background: #9b59b6;
+    color: #fff;
+}
+
+.scene-orange {
+    background: #e67e22;
+    color: #fff;
+}
+
+.scene-navy {
+    background: #34495e;
+    color: #fff;
+}
+
+.scene-coral {
+    background: #e96464;
+    color: #fff;
+}
+
+.scene-skyblue {
+    background: #3498db;
+    color: #fff;
+}
+
+.scene-chocolate {
+    background: #d35400;
+    color: #fff;
+}
+
+.scene-rose {
+    background: #e84393;
+    color: #fff;
+}
+
+.scene-end {
+    background: #34495e;
+    color: #fff;
+}
+
+/* Estilos para la escena de las flores amarillas */
+.scene-yellow-flowers {
+    background: #fdfd96; /* Amarillo pastel */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.flower-title {
+    font-size: 2.5em;
+    color: #6a0dad;
+    margin-bottom: 20px;
+}
+
+.final-flower-image {
+    width: 350px;
+    height: 350px;
+    border: 5px solid #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+
+.love-message {
+    font-size: 2em;
+    font-weight: bold;
+    color: #e67e22;
+    margin-top: 20px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
